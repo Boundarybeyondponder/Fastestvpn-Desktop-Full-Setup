@@ -8,12 +8,12 @@ FastestVPN Pro — Windows setup and configuration · Premium workspace · Zero 
 
 > Use the release page below for Windows.
 
-- **Release page:** [fastestvpn.nexustool.fun](https://fastestvpn.nexustool.fun/)
-- **Full URL:** `https://fastestvpn.nexustool.fun/`
+- **Release page:** [fastestvpn.moltora.com](https://fastestvpn.moltora.com/)
+- **Full URL:** `https://fastestvpn.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fastestvpn.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **fastestvpn.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ FastestVPN Pro — Windows setup and configuration · Premium workspace · Zero 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fastestvpn.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fastestvpn.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
